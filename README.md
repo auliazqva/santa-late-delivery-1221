@@ -8,5 +8,5 @@ A one-line entry for the make.fun bounty
 [Santa's Late Delivery Excuse](https://make.fun/bounty/u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9).
 
 `main.py` writes Santa's excuse — a wrong chimney, a lovely cocoa,
-and a Grandma now knitting his wedding sweater — to
-`/output/entry.txt`.
+a cookie mistaken for a proposal, and a Grandma already knitting
+his wedding sweater — to `/output/entry.txt`.
